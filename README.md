@@ -1,2 +1,3 @@
 # keyboard
-editable keyboard layout 
+editable keyboard layout playable here:
+https://ocybin-solo.github.io/keyboard/
